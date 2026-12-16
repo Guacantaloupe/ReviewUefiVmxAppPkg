@@ -27,3 +27,10 @@ Hyper-V and VBS compatibility is not guaranteed.
 ## License
 
 MIT
+
+
+## Repository screenshot
+
+![UefiVmxAppPkg GitHub repository](https://opengraph.githubassets.com/1/Guacantaloupe/UefiVmxAppPkg)
+
+[View UefiVmxAppPkg on GitHub](https://github.com/Guacantaloupe/UefiVmxAppPkg)
