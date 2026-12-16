@@ -34,3 +34,8 @@ MIT
 ![UefiVmxAppPkg GitHub repository](https://opengraph.githubassets.com/1/Guacantaloupe/UefiVmxAppPkg)
 
 [View UefiVmxAppPkg on GitHub](https://github.com/Guacantaloupe/UefiVmxAppPkg)
+
+## Repository screenshot
+
+![UefiVmxAppPkg private repository screenshot](docs/uefivmxapppkg-repo.png)
+
